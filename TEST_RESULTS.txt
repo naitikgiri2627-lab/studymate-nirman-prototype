@@ -1,0 +1,1 @@
+Impact edition: JavaScript syntax checks passed for app.js, data.js, practical.js and sw.js. Five activity definitions, answer indices and lesson links checked. Browser interaction, offline reload, screen-reader and voice testing pending. Previous edition browser results are not evidence for this revision.
